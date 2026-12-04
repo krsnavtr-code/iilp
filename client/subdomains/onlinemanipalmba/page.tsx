@@ -218,10 +218,10 @@ export default function OnlineManipalMbaPage({
 
   return (
     <div className="min-h-screen bg-[#f8f7fd] text-[#1e1742] font-sans selection:bg-[#e85923] selection:text-white">
-      {/* Google Tag (AW-18394023977) */}
+      {/* Google Tag (AW-18611136763) */}
       <Script
         async
-        src="https://www.googletagmanager.com/gtm.js?id=AW-18394023977"
+        src="https://www.googletagmanager.com/gtm.js?id=AW-18611136763"
         strategy="afterInteractive"
       />
       <Script

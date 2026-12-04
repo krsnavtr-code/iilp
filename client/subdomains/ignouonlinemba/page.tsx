@@ -252,10 +252,10 @@ export default function IgnouOnlineMbaPage({
 
   return (
     <div className="min-h-screen bg-[#f5f8fc] text-[#12233b] font-sans antialiased selection:bg-[#f3c64b] selection:text-[#071a36]">
-      {/* Google Tag (AW-18394023977) */}
+      {/* Google Tag (AW-18611136763) */}
       <Script
         async
-        src="https://www.googletagmanager.com/gtm.js?id=AW-18394023977"
+        src="https://www.googletagmanager.com/gtm.js?id=AW-18611136763"
         strategy="afterInteractive"
       />
       <Script

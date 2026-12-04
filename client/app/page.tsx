@@ -139,10 +139,10 @@ export default function RootHomePage() {
 
   return (
     <div className="min-h-screen bg-[#f8fafc] text-slate-900 font-sans flex flex-col selection:bg-[#ffbd25] selection:text-[#071b4b]">
-      {/* Google Tag (AW-18394023977) */}
+      {/* Google Tag (AW-18611136763) */}
       <Script
         async
-        src="https://www.googletagmanager.com/gtm.js?id=AW-18394023977"
+        src="https://www.googletagmanager.com/gtm.js?id=AW-18611136763"
         strategy="afterInteractive"
       />
       <Script

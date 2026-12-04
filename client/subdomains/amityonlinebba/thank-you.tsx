@@ -12,10 +12,10 @@ export default function AmityOnlineBbaThankYou({
 }) {
   return (
     <div className="min-h-screen bg-[#f5f7fb] text-[#17243a] font-sans flex flex-col justify-between selection:bg-[#ffc21c] selection:text-[#071f58]">
-      {/* Google Tag (AW-18394023977) */}
+      {/* Google Tag (AW-18611136763) */}
       <Script
         async
-        src="https://www.googletagmanager.com/gtm.js?id=AW-18394023977"
+        src="https://www.googletagmanager.com/gtm.js?id=AW-18611136763"
         strategy="afterInteractive"
       />
       <Script

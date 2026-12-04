@@ -138,10 +138,10 @@ export default function IimsrAdmissionLandingPage({
 
   return (
     <div className="min-h-screen bg-white text-[#17233d] font-sans antialiased selection:bg-[#ffbd25] selection:text-[#071b4b]">
-      {/* Google Tag (AW-18394023977) */}
+      {/* Google Tag (AW-18611136763) */}
       <Script
         async
-        src="https://www.googletagmanager.com/gtm.js?id=AW-18394023977"
+        src="https://www.googletagmanager.com/gtm.js?id=AW-18611136763"
         strategy="afterInteractive"
       />
       <Script
