@@ -152,7 +152,7 @@ export default function PolicyLayout({
               <strong>Corporate &amp; Admission Office:</strong> E-48, Sector 3, Noida, Gautam Budh Nagar, Uttar Pradesh - 201301, India.
             </p>
             <p>
-              <strong>Helpline:</strong> +91 90272 39150 | <strong>Email:</strong> info@iimsr.net.in | <strong>Website:</strong> https://iimsr.net.in
+              <strong>Helpline:</strong> +91 9266585858 | <strong>Email:</strong> info@iimsr.net.in | <strong>Website:</strong> https://iimsr.net.in
             </p>
             <p className="text-slate-400 pt-2">
               © {new Date().getFullYear()} Imperial Institute of Management Science &amp; Research (IIMSR). All rights reserved. Providing industry-oriented online &amp; distance education programs in Management, Technology, Computer Applications, and Engineering Diplomas.

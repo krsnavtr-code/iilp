@@ -8,8 +8,8 @@ import Image from "next/image";
 import { useRouter } from "next/navigation";
 import CompliantFooter from "./components/CompliantFooter";
 
-const WA_NUMBER = "919027239150";
-const DISPLAY_PHONE = "90272 39150";
+const WA_NUMBER = "919266585858";
+const DISPLAY_PHONE = "9266585858";
 const HELPLINE_PHONE = "+91 9266585858";
 
 interface CourseCategory {
@@ -181,7 +181,7 @@ export default function RootHomePage() {
                 rel="noopener noreferrer"
                 className="text-emerald-400 font-bold hover:underline"
               >
-                {DISPLAY_PHONE}
+                Chat on WhatsApp
               </a>
             </span>
           </div>
@@ -304,7 +304,7 @@ export default function RootHomePage() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-emerald-600 text-white font-extrabold text-xs sm:text-sm shadow-md hover:bg-emerald-700 transition-all"
                 >
-                  <span>💬 WhatsApp: {DISPLAY_PHONE}</span>
+                  <span>💬 WhatsApp Us</span>
                 </a>
               </div>
             </div>

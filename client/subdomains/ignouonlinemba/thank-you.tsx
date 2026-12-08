@@ -6,7 +6,7 @@ import Link from "next/link";
 import Image from "next/image";
 import CompliantFooter from "@/app/components/CompliantFooter";
 
-const WA_NUMBER = "919027239150";
+const WA_NUMBER = "919266585858";
 
 export default function IgnouOnlineMbaThankYou({
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
@@ -147,7 +147,7 @@ export default function IgnouOnlineMbaThankYou({
             </a>
 
             <a
-              href="tel:+919027239150"
+              href="tel:+919266585858"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-bold text-sm bg-[#071a36] text-white hover:bg-[#0b2c55] shadow-[0_8px_20px_rgba(7,26,54,0.2)] transition-all"
             >
               <span>📞</span> Call Now

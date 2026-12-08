@@ -82,8 +82,8 @@ export default function ContactUsContent() {
             </a>
             <br />
             Alternate / WhatsApp:{" "}
-            <a href="https://wa.me/919027239150" target="_blank" rel="noopener noreferrer" className="font-bold text-emerald-600 hover:underline">
-              +91 90272 39150
+            <a href="https://wa.me/919266585858" target="_blank" rel="noopener noreferrer" className="font-bold text-emerald-600 hover:underline">
+              +91 9266585858
             </a>
           </p>
         </div>

@@ -5,8 +5,8 @@ import { useRouter } from "next/navigation";
 import Image from "next/image";
 import Script from "next/script";
 
-const WA_NUMBER = "919027239150";
-const DISPLAY_PHONE = "90272 39150";
+const WA_NUMBER = "919266585858";
+const DISPLAY_PHONE = "9266585858";
 
 interface IimsrPageProps {
   subdomain?: string;
@@ -174,7 +174,7 @@ export default function IimsrLandingPage({
                 rel="noopener noreferrer"
                 className="text-emerald-400 font-bold hover:underline"
               >
-                {DISPLAY_PHONE}
+                Chat on WhatsApp
               </a>
             </span>
           </div>
@@ -287,7 +287,7 @@ export default function IimsrLandingPage({
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl font-extrabold text-sm text-white bg-[#071b4b] hover:-translate-y-0.5 hover:brightness-105 active:translate-y-0 transition-all"
                   href={`tel:+91${WA_NUMBER}`}
                 >
-                  ☎ Call {DISPLAY_PHONE}
+                  ☎ Call Now
                 </a>
               </div>
 
@@ -730,7 +730,7 @@ export default function IimsrLandingPage({
                   rel="noopener noreferrer"
                   className="text-emerald-400 font-bold hover:underline"
                 >
-                  {DISPLAY_PHONE}
+                  Chat on WhatsApp
                 </a>
               </div>
               <div>

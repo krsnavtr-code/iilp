@@ -63,7 +63,7 @@ export default function DisclaimerContent(_props?: DisclaimerContentProps) {
         </p>
         <div className="bg-slate-50 border border-slate-200 rounded-lg p-4 mt-2 text-xs space-y-1">
           <div><strong>Address:</strong> E-48, Sector 3, Noida, Gautam Budh Nagar, Uttar Pradesh - 201301</div>
-          <div><strong>Helpline:</strong> +91 90272 39150</div>
+          <div><strong>Helpline:</strong> +91 9266585858</div>
           <div><strong>Email:</strong> info@iimsr.net.in</div>
         </div>
       </div>

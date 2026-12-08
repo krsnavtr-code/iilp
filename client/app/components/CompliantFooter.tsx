@@ -70,8 +70,8 @@ export default function CompliantFooter({
                 <span>•</span>
                 <span>
                   WhatsApp:{" "}
-                  <a href="https://wa.me/919027239150" target="_blank" rel="noopener noreferrer" className={`${isDark ? "text-emerald-400" : "text-emerald-600 font-bold"} hover:underline`}>
-                    +91 90272 39150
+                  <a href="https://wa.me/919266585858" target="_blank" rel="noopener noreferrer" className={`${isDark ? "text-emerald-400" : "text-emerald-600 font-bold"} hover:underline`}>
+                    +91 9266585858
                   </a>
                 </span>
                 <span>•</span>

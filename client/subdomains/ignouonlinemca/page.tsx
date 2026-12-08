@@ -7,8 +7,8 @@ import { useRouter } from "next/navigation";
 import Image from "next/image";
 import CompliantFooter from "@/app/components/CompliantFooter";
 
-const WA_NUMBER = "919027239150";
-const DISPLAY_PHONE = "+919027239150";
+const WA_NUMBER = "919266585858";
+const DISPLAY_PHONE = "+919266585858";
 
 export default function IgnouOnlineMcaPage({
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
@@ -352,8 +352,7 @@ export default function IgnouOnlineMcaPage({
           <div className="hidden sm:flex items-center gap-3 text-slate-300">
             <span>
               Student Tech Helpline:{" "}
-              <a href={`tel:${DISPLAY_PHONE}`} className="text-white font-bold hover:text-[#f4c64b]">
-                {DISPLAY_PHONE}
+              <a href={`tel:$ Helpline`} className="text-white font-bold hover:text-[#f4c64b]"> Helpline
               </a>
             </span>
             <span>•</span>
@@ -391,7 +390,7 @@ export default function IgnouOnlineMcaPage({
 
             <div className="flex items-center gap-2.5 sm:gap-3">
               <a
-                href={`tel:${DISPLAY_PHONE}`}
+                href={`tel:$ Helpline`}
                 className="hidden sm:inline-flex items-center justify-center gap-1.5 px-4 sm:px-5 py-2.5 sm:py-3 rounded-xl sm:rounded-2xl text-xs sm:text-sm font-extrabold bg-white/10 text-white border border-white/20 hover:bg-white/20 transition-all"
               >
                 <span>📞</span> Call Advisor
@@ -1303,10 +1302,10 @@ export default function IgnouOnlineMcaPage({
               Get Free Admission Assistance →
             </button>
             <a
-              href={`tel:${DISPLAY_PHONE}`}
+              href={`tel:$ Helpline`}
               className="px-8 py-4 rounded-2xl font-bold text-sm sm:text-base bg-white/10 text-white border border-white/20 hover:bg-white/20 transition-all"
             >
-              Call Helpline: {DISPLAY_PHONE}
+              Call Helpline
             </a>
           </div>
         </div>
@@ -1324,7 +1323,7 @@ export default function IgnouOnlineMcaPage({
       {/* 14. MOBILE STICKY FLOATING CTA BAR */}
       <div className="sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-[#e2eaf4] p-2.5 px-4 flex items-center justify-between gap-2 shadow-[0_-5px_20px_rgba(0,0,0,0.1)]">
         <a
-          href={`tel:${DISPLAY_PHONE}`}
+          href={`tel:$ Helpline`}
           className="flex-1 py-3 px-2 rounded-xl font-bold text-xs bg-[#f0f4f9] text-[#071a36] text-center border border-[#d6e2f0]"
         >
           📞 Call

@@ -96,7 +96,7 @@ export default function AboutUsContent() {
               Admission Helpline:
             </span>
             <a href="tel:+919266585858" className="text-blue-700 font-bold hover:underline">
-              Call Helpline / +91 90272 39150
+              Call Helpline / +91 9266585858
             </a>
           </div>
           <div className="space-y-1">

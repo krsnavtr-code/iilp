@@ -4,8 +4,8 @@ import Link from "next/link";
 import Image from "next/image";
 import Script from "next/script";
 
-const WA_NUMBER = "919027239150";
-const DISPLAY_PHONE = "90272 39150";
+const WA_NUMBER = "919266585858";
+const DISPLAY_PHONE = "9266585858";
 const HELPLINE_PHONE = "+91 9266585858";
 
 interface AdmissionThankYouProps {
@@ -126,7 +126,7 @@ export default function AdmissionThankYou({
               href="tel:+919266585858"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-extrabold text-sm text-[#071b4b] bg-[#f6f8fc] border border-[#d9deea] hover:bg-gray-100 transition-all"
             >
-              Call Helpline: {HELPLINE_PHONE}
+              Call Helpline
             </a>
           </div>
         </div>

@@ -1492,7 +1492,7 @@ export default function AmityOnlineBbaPage({
         {/* WhatsApp Icon Button */}
         <a
           className="relative w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#20c76a] text-white flex items-center justify-center shadow-[0_12px_28px_rgba(32,199,106,0.4)] hover:scale-110 transition-transform active:scale-95"
-          href="https://wa.me/919027239150?text=Hi%2C%20I%20want%20details%20about%20Amity%20Online%20BBA"
+          href="https://wa.me/919266585858?text=Hi%2C%20I%20want%20details%20about%20Amity%20Online%20BBA"
           aria-label="WhatsApp"
           target="_blank"
           rel="noopener noreferrer"
@@ -1518,7 +1518,7 @@ export default function AmityOnlineBbaPage({
 
       <a
         className="fixed right-4 bottom-4 z-40 w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-[#0b3d80] text-white flex items-center justify-center shadow-[0_12px_28px_rgba(0,0,0,0.22)] hover:scale-105 transition-transform"
-        href="tel:+919027239150"
+        href="tel:+919266585858"
         aria-label="Call"
       >
         <svg
@@ -1538,7 +1538,7 @@ export default function AmityOnlineBbaPage({
       <div className="sm:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-[#e0e5ed] p-2 z-40 flex gap-2 shadow-lg">
         <a
           className="flex-1 text-center py-3 rounded-xl font-black text-xs bg-[#e9fbf1] text-[#12864a] border border-[#c3f2d7]"
-          href="https://wa.me/919027239150?text=Hi%2C%20I%20want%20details%20about%20Amity%20Online%20BBA"
+          href="https://wa.me/919266585858?text=Hi%2C%20I%20want%20details%20about%20Amity%20Online%20BBA"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -1546,7 +1546,7 @@ export default function AmityOnlineBbaPage({
         </a>
         <a
           className="flex-1 text-center py-3 rounded-xl font-black text-xs bg-[#ffc21c] text-[#071f58] shadow-sm"
-          href="tel:+919027239150"
+          href="tel:+919266585858"
         >
           Call Now
         </a>

@@ -142,7 +142,7 @@ export default function AmityOnlineMcaThankYou({
           {/* CTAs */}
           <div className="flex flex-wrap items-center justify-center gap-3.5">
             <a
-              href="https://wa.me/919027239150?text=Hi%2C%20I%20just%20enquired%20for%20Amity%20Online%20MCA%20and%20need%20details."
+              href="https://wa.me/919266585858?text=Hi%2C%20I%20just%20enquired%20for%20Amity%20Online%20MCA%20and%20need%20details."
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-[#20c76a] hover:bg-[#1bb35e] text-white font-black text-xs sm:text-sm px-6 py-3.5 rounded-xl shadow-md transition-all"
@@ -152,7 +152,7 @@ export default function AmityOnlineMcaThankYou({
             </a>
 
             <a
-              href="tel:+919027239150"
+              href="tel:+919266585858"
               className="inline-flex items-center gap-2 bg-[#1b325e] hover:bg-[#0b2255] text-white font-black text-xs sm:text-sm px-6 py-3.5 rounded-xl shadow-md transition-all"
             >
               <span>Call Tech Counsellor</span>

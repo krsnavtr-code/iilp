@@ -7,8 +7,8 @@ import { useRouter } from "next/navigation";
 import Image from "next/image";
 import CompliantFooter from "@/app/components/CompliantFooter";
 
-const WA_NUMBER = "919027239150";
-const DISPLAY_PHONE = "+919027239150";
+const WA_NUMBER = "919266585858";
+const DISPLAY_PHONE = "+919266585858";
 
 export default function IgnouOnlineMbaPage({
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
