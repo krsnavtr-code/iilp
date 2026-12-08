@@ -77,8 +77,8 @@ export default function ContactUsContent() {
           <h3 className="text-sm font-bold text-slate-900">Phone &amp; WhatsApp</h3>
           <p className="text-xs text-slate-600">
             Helpline:{" "}
-            <a href="tel:+918287434343" className="font-bold text-[#071b4b] hover:underline">
-              +91 8287434343
+            <a href="tel:+919266585858" className="font-bold text-[#071b4b] hover:underline">
+              Call Helpline
             </a>
             <br />
             Alternate / WhatsApp:{" "}

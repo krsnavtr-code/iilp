@@ -10,7 +10,7 @@ import CompliantFooter from "./components/CompliantFooter";
 
 const WA_NUMBER = "919027239150";
 const DISPLAY_PHONE = "90272 39150";
-const HELPLINE_PHONE = "+91 8287434343";
+const HELPLINE_PHONE = "+91 9266585858";
 
 interface CourseCategory {
   id: string;
@@ -168,9 +168,8 @@ export default function RootHomePage() {
           </div>
           <div className="flex items-center gap-4 text-xs mx-auto sm:mx-0">
             <span>
-              Helpline:{" "}
-              <a href="tel:+918287434343" className="text-[#ffbd25] font-bold hover:underline">
-                {HELPLINE_PHONE}
+              <a href="tel:+919266585858" className="text-[#ffbd25] font-bold hover:underline">
+                Call Helpline
               </a>
             </span>
             <span className="hidden sm:inline text-white/30">•</span>
@@ -294,10 +293,10 @@ export default function RootHomePage() {
               {/* Direct Call & WhatsApp Actions */}
               <div className="flex flex-wrap items-center gap-3 pt-2">
                 <a
-                  href={`tel:+918287434343`}
+                  href={`tel:+919266585858`}
                   className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#071b4b] text-white font-extrabold text-xs sm:text-sm shadow-md hover:bg-[#0c2a75] transition-all"
                 >
-                  <span>📞 Call Helpline: +91 8287434343</span>
+                  <span>📞 Call Helpline</span>
                 </a>
                 <a
                   href={`https://wa.me/${WA_NUMBER}?text=Hi%2C%20I%20want%20IIMSR%20admission%20guidance.`}
@@ -799,7 +798,7 @@ export default function RootHomePage() {
                 },
                 {
                   q: "How do I apply and what documents are required?",
-                  a: "Fill out the admission enquiry form on this page or call our helpline (+91 8287434343). You will need self-attested soft copies of your 10th/12th/Graduation mark sheets, photo ID proof, and passport-size photographs.",
+                  a: "Fill out the admission enquiry form on this page or call our helpline. You will need self-attested soft copies of your 10th/12th/Graduation mark sheets, photo ID proof, and passport-size photographs.",
                 },
               ].map((faq, idx) => (
                 <div
@@ -840,7 +839,7 @@ export default function RootHomePage() {
         </a>
         <a
           className="flex-1 py-3 px-2 rounded-xl text-xs font-extrabold bg-gradient-to-br from-[#ffc52c] to-[#f28a00] text-slate-900 text-center flex items-center justify-center gap-1.5 shadow-sm active:brightness-95 transition-all"
-          href="tel:+918287434343"
+          href="tel:+919266585858"
         >
           Call Helpline
         </a>

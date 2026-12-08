@@ -158,7 +158,7 @@ export default function IgnouOnlineMcaThankYou({
               href="tel:+919027239150"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-bold text-sm bg-[#071a36] text-white hover:bg-[#0b2c55] shadow-[0_8px_20px_rgba(7,26,54,0.2)] transition-all"
             >
-              <span>📞</span> Call +91 8287434343
+              <span>📞</span> Call Now
             </a>
           </div>
         </div>

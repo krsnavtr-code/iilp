@@ -7,7 +7,7 @@ import Script from "next/script";
 
 const WA_NUMBER = "919027239150";
 const DISPLAY_PHONE = "90272 39150";
-const HELPLINE_PHONE = "+91 8287434343";
+const HELPLINE_PHONE = "+91 9266585858";
 
 interface AdmissionPageProps {
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
@@ -165,9 +165,8 @@ export default function IimsrAdmissionLandingPage({
           </div>
           <div className="flex items-center gap-4 text-xs font-semibold">
             <span>
-              Helpline:{" "}
-              <a href="tel:+918287434343" className="text-[#ffbd25] font-bold hover:underline">
-                {HELPLINE_PHONE}
+              <a href="tel:+919266585858" className="text-[#ffbd25] font-bold hover:underline">
+                Call Helpline
               </a>
             </span>
             <span>•</span>
@@ -289,7 +288,7 @@ export default function IimsrAdmissionLandingPage({
                 </button>
                 <a
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl font-extrabold text-sm text-white bg-[#071b4b] hover:-translate-y-0.5 hover:brightness-105 active:translate-y-0 transition-all"
-                  href="tel:+918287434343"
+                  href="tel:+919266585858"
                 >
                   ☎ Call: {HELPLINE_PHONE}
                 </a>
@@ -814,7 +813,7 @@ export default function IimsrAdmissionLandingPage({
                   </span>
                 </summary>
                 <p className="text-[#647087] text-xs sm:text-sm mt-2.5 mb-0 leading-relaxed">
-                  Submit the online enquiry form or call +91 8287434343. An admission counsellor will provide course-specific eligibility, installment options, and scholarship criteria.
+                  Submit the online enquiry form or call our helpline. An admission counsellor will provide course-specific eligibility, installment options, and scholarship criteria.
                 </p>
               </details>
 
@@ -864,8 +863,8 @@ export default function IimsrAdmissionLandingPage({
             <div className="space-y-1.5 text-xs">
               <div>
                 <strong>Admission Helpline:</strong>{" "}
-                <a href="tel:+918287434343" className="text-white font-bold hover:underline">
-                  {HELPLINE_PHONE}
+                <a href="tel:+919266585858" className="text-white font-bold hover:underline">
+                  Call Helpline
                 </a>
               </div>
               <div>
@@ -919,7 +918,7 @@ export default function IimsrAdmissionLandingPage({
         </a>
         <a
           className="flex-1 py-3 px-2 rounded-xl text-[13px] font-extrabold bg-gradient-to-br from-[#ffc52c] to-[#f28a00] text-[#151515] text-center flex items-center justify-center gap-1.5 shadow-sm active:brightness-95 transition-all"
-          href="tel:+918287434343"
+          href="tel:+919266585858"
         >
           Call Now
         </a>

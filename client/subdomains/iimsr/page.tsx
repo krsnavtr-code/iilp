@@ -161,8 +161,8 @@ export default function IimsrLandingPage({
           <div className="flex items-center gap-4 text-xs font-semibold">
             <span>
               Helpline:{" "}
-              <a href="tel:+918287434343" className="text-[#ffbd25] font-bold hover:underline">
-                +91 8287434343
+              <a href="tel:+919266585858" className="text-[#ffbd25] font-bold hover:underline">
+                Call Helpline
               </a>
             </span>
             <span>•</span>
@@ -718,8 +718,8 @@ export default function IimsrLandingPage({
             <div className="space-y-1.5 text-xs">
               <div>
                 <strong>Admission Helpline:</strong>{" "}
-                <a href="tel:+918287434343" className="text-white font-bold hover:underline">
-                  +91 8287434343
+                <a href="tel:+919266585858" className="text-white font-bold hover:underline">
+                  Call Helpline
                 </a>
               </div>
               <div>

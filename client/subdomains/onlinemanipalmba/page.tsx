@@ -246,8 +246,6 @@ export default function OnlineManipalMbaPage({
             </span>
           </div>
           <div className="hidden sm:flex items-center gap-4 text-slate-300">
-            <span>Admission Helpline: <strong className="text-white">+91 8287434343</strong></span>
-            <span>•</span>
             <a href="/disclaimer" className="text-[#f5c84b] hover:underline font-semibold">Statutory Disclosure</a>
           </div>
         </div>

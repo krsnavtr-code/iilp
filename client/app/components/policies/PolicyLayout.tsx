@@ -34,9 +34,8 @@ export default function PolicyLayout({
           </div>
           <div className="flex items-center gap-4 text-[11px] text-slate-200">
             <span>
-              Helpline:{" "}
-              <a href="tel:+918287434343" className="text-[#f5c84b] font-bold hover:underline">
-                +91 8287434343
+              <a href="tel:+919266585858" className="text-[#f5c84b] font-bold hover:underline">
+                Call Helpline
               </a>
             </span>
             <span className="hidden sm:inline text-white/30">•</span>
@@ -153,7 +152,7 @@ export default function PolicyLayout({
               <strong>Corporate &amp; Admission Office:</strong> E-48, Sector 3, Noida, Gautam Budh Nagar, Uttar Pradesh - 201301, India.
             </p>
             <p>
-              <strong>Helpline:</strong> +91 8287434343 / +91 90272 39150 | <strong>Email:</strong> info@iimsr.net.in | <strong>Website:</strong> https://iimsr.net.in
+              <strong>Helpline:</strong> +91 90272 39150 | <strong>Email:</strong> info@iimsr.net.in | <strong>Website:</strong> https://iimsr.net.in
             </p>
             <p className="text-slate-400 pt-2">
               © {new Date().getFullYear()} Imperial Institute of Management Science &amp; Research (IIMSR). All rights reserved. Providing industry-oriented online &amp; distance education programs in Management, Technology, Computer Applications, and Engineering Diplomas.

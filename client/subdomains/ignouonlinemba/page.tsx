@@ -280,8 +280,6 @@ export default function IgnouOnlineMbaPage({
             </span>
           </div>
           <div className="hidden sm:flex items-center gap-3 text-slate-300">
-            <span>Student Helpline: <strong className="text-white">+91 8287434343</strong></span>
-            <span>•</span>
             <a href="/disclaimer" className="text-[#f4c64b] hover:underline">Statutory Disclosure</a>
           </div>
         </div>

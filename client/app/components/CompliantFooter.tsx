@@ -63,9 +63,8 @@ export default function CompliantFooter({
               </div>
               <div className={`flex flex-wrap items-center gap-x-4 gap-y-1 ${isDark ? "text-slate-300" : "text-slate-700"}`}>
                 <span>
-                  Helpline:{" "}
-                  <a href="tel:+918287434343" className={`${isDark ? "text-amber-300" : "text-blue-700 font-bold"} hover:underline`}>
-                    +91 8287434343
+                  <a href="tel:+919266585858" className={`${isDark ? "text-amber-300" : "text-blue-700 font-bold"} hover:underline`}>
+                    Call Helpline
                   </a>
                 </span>
                 <span>•</span>
