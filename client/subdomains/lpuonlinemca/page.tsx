@@ -1,0 +1,106 @@
+"use client";
+
+import LpuLandingTemplate, { LpuLandingData } from "@/app/components/templates/LpuLandingTemplate";
+
+const data: LpuLandingData = {
+  subdomain: "lpuonlinemca",
+  universityName: "Lovely Professional University (LPU Online)",
+  programName: "Online MCA",
+  offerBarRight: "Online MCA Admission Enquiry • Request Current Offer Details",
+  heroBgImage: "https://d34odytkc8nsi8.cloudfront.net/universities/banners/1763454309582-1.webp",
+  logoSrc: "/images/iimsr-logo.png",
+  kicker: "LOVELY PROFESSIONAL UNIVERSITY (LPU)",
+  heroTitleLine1: "Same Degree.",
+  heroTitleAccent: "Now Online.",
+  heroTitleLine3: "Online MCA",
+  heroCopy:
+    "Advance your tech career with the 2-Year Online MCA from Lovely Professional University. Master AI, Machine Learning, Cloud Computing, Data Science and Full Stack Development.",
+  grantTitle: "Student Grant Options Available*",
+  grantSubtitle: "Ask about current student grant and No-Cost EMI options.",
+  heroPoints: [
+    { icon: "₹", text: "No-Cost EMI options available*" },
+    { icon: "🎓", text: "UGC-DEB Entitled Online Degree" },
+    { icon: "💻", text: "Live + Recorded Lectures" },
+    { icon: "🧭", text: "Placement & Career Support" },
+  ],
+  noteLine: "*Subject to university eligibility and current admission cycle terms.",
+  formTitle: "Request LPU Online MCA Details",
+  formSubtitle: "Get fee structure, syllabus & eligibility guidance.",
+  qualificationOptions: ["BCA", "B.Sc. (CS / IT)", "B.Tech / B.E.", "Other Graduate Degree"],
+  interestLabel: "Preferred Specialisation",
+  interestOptions: [
+    "Machine Learning & AI",
+    "Data Science",
+    "Cyber Security",
+    "Full Stack Web Development",
+    "Cloud Computing",
+    "Need Counselling",
+  ],
+  proofItems: [
+    { icon: "🏛️", value: "NAAC A++", label: "Accredited University" },
+    { icon: "📜", value: "UGC-DEB", label: "Entitled Online Degree" },
+    { icon: "⏱️", value: "2 Years", label: "4 Semesters" },
+    { icon: "💻", value: "100% Online", label: "Flexible Learning" },
+  ],
+  whyEyebrow: "WHY LPU ONLINE MCA",
+  whyTitle: "Upgrade Your Computing & Software Skills",
+  whySubtitle: "Built for IT graduates and working professionals aiming for senior software and data roles.",
+  whyCards: [
+    { icon: "🤖", title: "Modern Tech Specialisations", desc: "Choose from AI/ML, Data Science, Cloud Computing, Cyber Security, and Full Stack." },
+    { icon: "🎥", title: "Live & Recorded Sessions", desc: "Learn from experienced faculty with weekend live classes and 24/7 recorded access." },
+    { icon: "🏆", title: "Same Degree Value", desc: "UGC-DEB entitled postgraduate degree recognised across corporate and government sectors." },
+    { icon: "💳", title: "Flexible Fee & EMI", desc: "Semester-wise payment plans and No-Cost EMI options available for eligible learners." },
+    { icon: "🧪", title: "Practical & Project Work", desc: "Hands-on coding assignments, capstone projects and industry-relevant case studies." },
+    { icon: "🤝", title: "Career Support", desc: "Resume reviews, mock interviews and placement assistance workshops." },
+  ],
+  specialsEyebrow: "SPECIALISATIONS",
+  specialsTitle: "In-Demand MCA Specialisations",
+  specialsSubtitle: "Align your postgraduate degree with high-growth technology domains.",
+  specials: [
+    "Machine Learning & AI",
+    "Data Science",
+    "Cyber Security",
+    "Full Stack Web Development",
+    "Cloud Computing",
+    "AR / VR & Game Dev",
+    "Database Administration",
+    "Software Engineering",
+  ],
+  snapshotEyebrow: "PROGRAMME SNAPSHOT",
+  snapshotTitle: "Eligibility & Fee Overview",
+  snapshotSubtitle: "Confirm exact intake-wise fees and bridge paper rules with our counsellor.",
+  eligibilityTitle: "Eligibility Criteria",
+  eligibilityPoints: [
+    "BCA / B.Sc. (Computer Science / IT) / B.E. / B.Tech. from a recognised university.",
+    "Graduates from other streams with Mathematics at 10+2 or graduation level (bridge course may apply).",
+    "No entrance exam required for admission.",
+  ],
+  feeTitle: "Fee & Payment Options",
+  feePoints: [
+    "Semester-wise and annual payment options available.",
+    "No-Cost EMI and student grant options subject to eligibility.",
+    "University fees are separate and paid directly to the university.",
+  ],
+  stepsEyebrow: "ADMISSION PROCESS",
+  stepsTitle: "4 Simple Steps to Enrol",
+  steps: [
+    { num: "1", title: "Enquire Online", desc: "Submit your details for free counselling." },
+    { num: "2", title: "Document Check", desc: "Verify graduation mark sheets and ID." },
+    { num: "3", title: "Fee Payment", desc: "Pay semester fee or opt for EMI." },
+    { num: "4", title: "Start Learning", desc: "Get LMS access and begin classes." },
+  ],
+  faqs: [
+    { q: "Can non-CS graduates apply for LPU Online MCA?", a: "Yes, graduates from other streams may apply if they studied Mathematics at 10+2 or graduation level, subject to university bridge course rules." },
+    { q: "What is the duration of LPU Online MCA?", a: "It is a 2-year postgraduate programme divided into 4 semesters." },
+    { q: "Are exams conducted online?", a: "Yes, assessments and examinations are conducted in online proctored mode as per university guidelines." },
+  ],
+  ctaTitle: "Ready to Start Your LPU Online MCA?",
+  ctaSubtitle: "Get complete syllabus, fee structure and scholarship details.",
+  noticeText: "Disclaimer: Independent admission guidance page by IIMSR. University fees are separate. Programme details are subject to Lovely Professional University norms.",
+  popupTitle: "Apply for LPU Online MCA",
+  popupSubtitle: "Share your details for free counselling & fee structure.",
+};
+
+export default function LpuOnlineMcaPage({ subdomain = "lpuonlinemca" }: { subdomain?: string }) {
+  return <LpuLandingTemplate data={data} subdomain={subdomain} />;
+}

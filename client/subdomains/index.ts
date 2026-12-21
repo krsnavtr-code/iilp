@@ -40,6 +40,50 @@ import IgnouOnlineMcaPage from "./ignouonlinemca/page";
 import IgnouOnlineMcaThankYou from "./ignouonlinemca/thank-you";
 import { metadata as ignouOnlineMcaMetadata } from "./ignouonlinemca/metadata";
 
+import LpuOnlineBbaPage from "./lpuonlinebba/page";
+import LpuOnlineBbaThankYou from "./lpuonlinebba/thank-you";
+import { metadata as lpuOnlineBbaMetadata } from "./lpuonlinebba/metadata";
+
+import LpuOnlineMcaPage from "./lpuonlinemca/page";
+import LpuOnlineMcaThankYou from "./lpuonlinemca/thank-you";
+import { metadata as lpuOnlineMcaMetadata } from "./lpuonlinemca/metadata";
+
+import LpuOnlineBcaPage from "./lpuonlinebca/page";
+import LpuOnlineBcaThankYou from "./lpuonlinebca/thank-you";
+import { metadata as lpuOnlineBcaMetadata } from "./lpuonlinebca/metadata";
+
+import CuOnlineMcaPage from "./cuonlinemca/page";
+import CuOnlineMcaThankYou from "./cuonlinemca/thank-you";
+import { metadata as cuOnlineMcaMetadata } from "./cuonlinemca/metadata";
+
+import CuOnlineBcaPage from "./cuonlinebca/page";
+import CuOnlineBcaThankYou from "./cuonlinebca/thank-you";
+import { metadata as cuOnlineBcaMetadata } from "./cuonlinebca/metadata";
+
+import CuOnlineBbaPage from "./cuonlinebba/page";
+import CuOnlineBbaThankYou from "./cuonlinebba/thank-you";
+import { metadata as cuOnlineBbaMetadata } from "./cuonlinebba/metadata";
+
+import CuOnlineMbaPage from "./cuonlinemba/page";
+import CuOnlineMbaThankYou from "./cuonlinemba/thank-you";
+import { metadata as cuOnlineMbaMetadata } from "./cuonlinemba/metadata";
+
+import GlaOnlineMbaPage from "./glaonlinemba/page";
+import GlaOnlineMbaThankYou from "./glaonlinemba/thank-you";
+import { metadata as glaOnlineMbaMetadata } from "./glaonlinemba/metadata";
+
+import GlaOnlineBbaPage from "./glaonlinebba/page";
+import GlaOnlineBbaThankYou from "./glaonlinebba/thank-you";
+import { metadata as glaOnlineBbaMetadata } from "./glaonlinebba/metadata";
+
+import GlaOnlineBcaPage from "./glaonlinebca/page";
+import GlaOnlineBcaThankYou from "./glaonlinebca/thank-you";
+import { metadata as glaOnlineBcaMetadata } from "./glaonlinebca/metadata";
+
+import GlaOnlineMcaPage from "./glaonlinemca/page";
+import GlaOnlineMcaThankYou from "./glaonlinemca/thank-you";
+import { metadata as glaOnlineMcaMetadata } from "./glaonlinemca/metadata";
+
 export const SUBDOMAIN_REGISTRY: Record<string, SubdomainModule> = {
   // Main Admission Subdomains
   admission: {
@@ -110,6 +154,61 @@ export const SUBDOMAIN_REGISTRY: Record<string, SubdomainModule> = {
     Component: IgnouOnlineMcaPage,
     ThankYouComponent: IgnouOnlineMcaThankYou,
     metadata: ignouOnlineMcaMetadata,
+  },
+  lpuonlinebba: {
+    Component: LpuOnlineBbaPage,
+    ThankYouComponent: LpuOnlineBbaThankYou,
+    metadata: lpuOnlineBbaMetadata,
+  },
+  lpuonlinemca: {
+    Component: LpuOnlineMcaPage,
+    ThankYouComponent: LpuOnlineMcaThankYou,
+    metadata: lpuOnlineMcaMetadata,
+  },
+  lpuonlinebca: {
+    Component: LpuOnlineBcaPage,
+    ThankYouComponent: LpuOnlineBcaThankYou,
+    metadata: lpuOnlineBcaMetadata,
+  },
+  cuonlinemca: {
+    Component: CuOnlineMcaPage,
+    ThankYouComponent: CuOnlineMcaThankYou,
+    metadata: cuOnlineMcaMetadata,
+  },
+  cuonlinebca: {
+    Component: CuOnlineBcaPage,
+    ThankYouComponent: CuOnlineBcaThankYou,
+    metadata: cuOnlineBcaMetadata,
+  },
+  cuonlinebba: {
+    Component: CuOnlineBbaPage,
+    ThankYouComponent: CuOnlineBbaThankYou,
+    metadata: cuOnlineBbaMetadata,
+  },
+  cuonlinemba: {
+    Component: CuOnlineMbaPage,
+    ThankYouComponent: CuOnlineMbaThankYou,
+    metadata: cuOnlineMbaMetadata,
+  },
+  glaonlinemba: {
+    Component: GlaOnlineMbaPage,
+    ThankYouComponent: GlaOnlineMbaThankYou,
+    metadata: glaOnlineMbaMetadata,
+  },
+  glaonlinebba: {
+    Component: GlaOnlineBbaPage,
+    ThankYouComponent: GlaOnlineBbaThankYou,
+    metadata: glaOnlineBbaMetadata,
+  },
+  glaonlinebca: {
+    Component: GlaOnlineBcaPage,
+    ThankYouComponent: GlaOnlineBcaThankYou,
+    metadata: glaOnlineBcaMetadata,
+  },
+  glaonlinemca: {
+    Component: GlaOnlineMcaPage,
+    ThankYouComponent: GlaOnlineMcaThankYou,
+    metadata: glaOnlineMcaMetadata,
   },
 };
 
