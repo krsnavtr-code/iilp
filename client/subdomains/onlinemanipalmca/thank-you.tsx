@@ -48,7 +48,7 @@ export default function OnlineManipalMcaThankYou({
                 IIMSR
               </span>
               <span className="text-[10px] text-emerald-400 font-bold">
-                Authorized Admission Partner
+                Independent Admission Guidance
               </span>
             </div>
           </div>

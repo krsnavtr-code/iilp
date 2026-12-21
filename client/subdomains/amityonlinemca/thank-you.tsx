@@ -47,7 +47,7 @@ export default function AmityOnlineMcaThankYou({
                 IIMSR
               </span>
               <span className="text-[10px] text-[#ffd24a] font-bold">
-                Authorized Admission Partner
+                Independent Admission Guidance
               </span>
             </div>
           </div>

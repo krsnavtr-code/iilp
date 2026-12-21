@@ -21,7 +21,7 @@ export default function CtaBanner({
           Ready to Elevate Your Career with {universityName}?
         </h2>
         <p className="text-sm sm:text-base text-slate-300 mt-3 mb-8 leading-relaxed">
-          Take the first step today. Get unbiased counselling on syllabus, fee discounts, No-Cost EMI, and application assistance from certified counsellors.
+          Take the first step today. Get independent counselling on syllabus, fee discounts, No-Cost EMI, and application assistance from certified counsellors.
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-3.5">

@@ -142,7 +142,7 @@ export default function AmityOnlineMbaPage({
             <div className="flex items-center gap-1.5 mx-auto lg:mx-0">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
               <span className="text-white/90 text-xs font-semibold">
-                Authorized Admission &amp; Marketing Partner: <strong className="text-white font-bold">IIMSR</strong>
+                Independent Counselling &amp; Admission Guidance: <strong className="text-white font-bold">IIMSR</strong>
               </span>
             </div>
             <div className="flex flex-wrap items-center justify-center lg:justify-end gap-2 sm:gap-3 text-center mx-auto lg:mx-0">
@@ -195,7 +195,7 @@ export default function AmityOnlineMbaPage({
                   IIMSR
                 </span>
                 <span className="text-[10px] text-[#ffd24a] font-bold">
-                  Authorized Admission Partner
+                  Independent Admission Guidance
                 </span>
               </div>
             </div>

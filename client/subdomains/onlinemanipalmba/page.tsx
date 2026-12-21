@@ -242,7 +242,7 @@ export default function OnlineManipalMbaPage({
           <div className="flex items-center gap-1.5 mx-auto sm:mx-0">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
             <span>
-              Authorized Admission &amp; Marketing Channel Partner: <strong className="text-white font-bold">IIMSR</strong> (Online Manipal)
+              Independent Counselling &amp; Admission Guidance: <strong className="text-white font-bold">IIMSR</strong> (Online Manipal)
             </span>
           </div>
           <div className="hidden sm:flex items-center gap-4 text-slate-300">
@@ -272,7 +272,7 @@ export default function OnlineManipalMbaPage({
                 IIMSR
               </span>
               <span className="text-[10px] text-emerald-700 font-bold">
-                Authorized Admission Partner
+                Independent Admission Guidance
               </span>
             </div>
           </div>
