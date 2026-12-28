@@ -75,14 +75,6 @@ export default function AboutUsContent() {
               Autonomous Educational Institute of International Standards; Registered with Govt. of Karnataka
             </span>
           </div>
-          <div className="space-y-1">
-            <span className="font-semibold text-slate-500 uppercase tracking-wider text-[10px] block">
-              Official Portal:
-            </span>
-            <a href="https://iimsr.net.in" target="_blank" rel="noopener noreferrer" className="text-blue-700 font-bold hover:underline">
-              https://iimsr.net.in
-            </a>
-          </div>
           <div className="space-y-1 md:col-span-2">
             <span className="font-semibold text-slate-500 uppercase tracking-wider text-[10px] block">
               Corporate &amp; Admission Office:
