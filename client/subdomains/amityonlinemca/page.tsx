@@ -182,15 +182,7 @@ export default function AmityOnlineMcaPage({
           <div className="w-[min(1160px,92%)] mx-auto h-[60px] sm:h-[68px] flex items-center justify-between gap-4">
             {/* Logo & Authorized Partner Branding */}
             <div className="flex items-center gap-3">
-              <a href="#top" className="flex items-center">
-                <img
-                  src="/images/amity-logo.jpg"
-                  alt="Amity University Online"
-                  className="h-9 sm:h-11 w-auto object-contain rounded-md"
-                />
-              </a>
-              <div className="h-7 w-px bg-white/20 hidden sm:block"></div>
-              <div className="hidden sm:flex flex-col">
+              <div className="flex flex-col">
                 <span className="text-xs font-black text-white leading-tight">
                   IIMSR
                 </span>
@@ -1313,7 +1305,7 @@ export default function AmityOnlineMcaPage({
                   Accelerate Into High-Paying Tech Leadership Roles
                 </h2>
                 <p className="text-xs sm:text-sm text-[#dce8fa] leading-relaxed">
-                  Amity Online highlights 100% placement assistance, 450+ hiring
+                  Amity Online highlights career services and placement assistance, 450+ hiring
                   partners, and tech resume workshops connecting you with top
                   software product and IT consulting firms.
                 </p>

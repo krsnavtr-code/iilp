@@ -43,7 +43,7 @@ export default function OnlineManipalMcaThankYou({
               </span>
             </Link>
             <div className="h-7 w-px bg-white/20 hidden sm:block"></div>
-            <div className="hidden sm:flex flex-col">
+            <div className="flex flex-col">
               <span className="text-xs font-black leading-tight">
                 IIMSR
               </span>

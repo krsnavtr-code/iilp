@@ -36,18 +36,7 @@ export default function OnlineManipalMbaThankYou({
       <header className="bg-white border-b border-[#eae6f5] shadow-xs">
         <div className="w-[min(1160px,92%)] mx-auto h-[68px] flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <Link href="/" className="flex items-center gap-2">
-              <Image
-                src="/images/MUJ-logo.webp"
-                alt="Manipal University Jaipur"
-                width={160}
-                height={45}
-                className="h-8 sm:h-9 w-auto object-contain"
-                priority
-              />
-            </Link>
-            <div className="h-7 w-px bg-slate-200 hidden sm:block"></div>
-            <div className="hidden sm:flex flex-col">
+            <div className="flex flex-col">
               <span className="text-xs font-black leading-tight">
                 IIMSR
               </span>

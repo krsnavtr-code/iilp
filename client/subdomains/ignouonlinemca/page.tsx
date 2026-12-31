@@ -119,8 +119,8 @@ export default function IgnouOnlineMcaPage({
     {
       num: "03",
       badge: "Unbeatable ROI",
-      title: "Ultra-Affordable Fee (₹17,000/Sem)",
-      desc: "Total 2-year programme fee is only ₹68,000. Save over ₹1.5 - ₹2 Lakhs compared to expensive private university online MCA courses.",
+      title: "Ultra-Affordable Fee (₹12,700/Sem)",
+      desc: "Total 2-year programme fee is only ₹50,800. Save over ₹1.5 - ₹2 Lakhs compared to expensive private university online MCA courses.",
     },
     {
       num: "04",
@@ -244,7 +244,7 @@ export default function IgnouOnlineMcaPage({
     {
       step: "03",
       title: "Online Application Assistance",
-      desc: "Step-by-step guidance in completing your official IGNOU MCAOL registration and semester fee payment (₹17,000).",
+      desc: "Step-by-step guidance in completing your official IGNOU MCAOL registration and semester fee payment (₹12,700).",
       icon: "💻",
     },
     {
@@ -261,7 +261,7 @@ export default function IgnouOnlineMcaPage({
       role: "Full-Stack Developer at Tech Mahindra",
       background: "BCA Graduate (2022)",
       quote:
-        "Pursuing IGNOU Online MCA was the best decision for my career. While continuing my full-time job, I completed the degree without any stress. The ₹17,000 semester fee is unbelievable compared to private colleges charging ₹2.5 Lakhs!",
+        "Pursuing IGNOU Online MCA was the best decision for my career. While continuing my full-time job, I completed the degree without any stress. The ₹12,700 semester fee is unbelievable compared to private colleges charging ₹2.5 Lakhs!",
       rating: "5.0",
     },
     {
@@ -289,7 +289,7 @@ export default function IgnouOnlineMcaPage({
     },
     {
       q: "What is the fee structure for IGNOU Online MCA?",
-      a: "The programme fee is ₹17,000 per semester across 4 semesters, totaling ₹68,000 for the full two-year degree. A nominal registration fee and university examination fees (paid per semester form) apply separately. This is by far the most affordable AICTE-approved MCA in India.",
+      a: "The programme fee is ₹12,700 per semester across 4 semesters, totaling ₹50,800 for the full two-year degree. A nominal registration fee and university examination fees (paid per semester form) apply separately. This is by far the most affordable AICTE-approved MCA in India.",
     },
     {
       q: "Who is eligible for IGNOU Online MCA?",
@@ -369,16 +369,7 @@ export default function IgnouOnlineMcaPage({
           {/* Header Bar */}
           <header className="min-h-[76px] sm:min-h-[82px] bg-gradient-to-r from-[#06192f] via-[#0b274c] to-[#12365e] rounded-[22px] sm:rounded-[26px] px-4 sm:px-7 py-3 flex items-center justify-between shadow-[0_20px_46px_rgba(7,26,54,0.18)] border border-white/10">
             <div className="flex items-center gap-3 sm:gap-4">
-              <Image
-                src="/images/ignou-logo.png"
-                alt="IGNOU - The People's University"
-                width={260}
-                height={58}
-                className="h-9 sm:h-[48px] w-auto object-contain brightness-0 invert"
-                priority
-              />
-              <div className="h-8 w-px bg-white/20 hidden sm:block"></div>
-              <div className="hidden sm:flex flex-col">
+              <div className="flex flex-col">
                 <span className="text-xs font-black text-white leading-tight tracking-wide">
                   IIMSR
                 </span>
@@ -419,7 +410,7 @@ export default function IgnouOnlineMcaPage({
               <div>
                 <div className="flex flex-wrap items-center gap-2 mb-3 sm:mb-4">
                   <span className="inline-flex items-center gap-1.5 text-[#ffe296] text-xs font-black tracking-wider uppercase bg-white/10 px-3 py-1 rounded-full border border-white/15">
-                    <span>🏛️</span> IGNOU • SOCIS
+                    <span>🏛️</span> Independent MCA Counselling
                   </span>
                   <span className="inline-flex items-center gap-1 text-emerald-300 text-xs font-bold bg-emerald-500/15 px-3 py-1 rounded-full border border-emerald-400/20">
                     <span>✓</span> AICTE & UGC-DEB Entitled
@@ -434,14 +425,14 @@ export default function IgnouOnlineMcaPage({
                 </h1>
 
                 <p className="text-sm sm:text-base lg:text-lg leading-relaxed text-[#d7e5f5] max-w-[640px] mb-6 font-normal">
-                  Earn an AICTE-approved Master of Computer Applications from India&apos;s premier Central University. Master Artificial Intelligence, Cloud Computing, Full-Stack Architecture, and Big Data at just <strong>₹17,000 per semester</strong>.
+                  Earn an AICTE-approved Master of Computer Applications from India&apos;s premier Central University. Master Artificial Intelligence, Cloud Computing, Full-Stack Architecture, and Big Data at just <strong>₹12,700 per semester</strong>.
                 </p>
 
                 {/* Hero Feature Quick Bullets */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-7 text-xs sm:text-sm text-slate-200">
                   <div className="flex items-center gap-2 bg-white/[0.06] p-2.5 rounded-xl border border-white/10">
                     <span className="text-[#f5c84b] text-base">✦</span>
-                    <span><strong>₹17,000/Sem</strong> (Total ₹68,000 only)</span>
+                    <span><strong>₹12,700/Sem</strong> (Total ₹50,800 only)</span>
                   </div>
                   <div className="flex items-center gap-2 bg-white/[0.06] p-2.5 rounded-xl border border-white/10">
                     <span className="text-[#f5c84b] text-base">✦</span>
@@ -811,26 +802,26 @@ export default function IgnouOnlineMcaPage({
                 <div className="space-y-3 mb-6">
                   <div className="flex justify-between items-center py-2.5 border-b border-[#e2eaf4] text-xs sm:text-sm">
                     <span className="font-semibold text-[#44566c]">Semester 1 Fee</span>
-                    <strong className="text-[#071a36]">₹17,000</strong>
+                    <strong className="text-[#071a36]">₹12,700</strong>
                   </div>
                   <div className="flex justify-between items-center py-2.5 border-b border-[#e2eaf4] text-xs sm:text-sm">
                     <span className="font-semibold text-[#44566c]">Semester 2 Fee</span>
-                    <strong className="text-[#071a36]">₹17,000</strong>
+                    <strong className="text-[#071a36]">₹12,700</strong>
                   </div>
                   <div className="flex justify-between items-center py-2.5 border-b border-[#e2eaf4] text-xs sm:text-sm">
                     <span className="font-semibold text-[#44566c]">Semester 3 Fee</span>
-                    <strong className="text-[#071a36]">₹17,000</strong>
+                    <strong className="text-[#071a36]">₹12,700</strong>
                   </div>
                   <div className="flex justify-between items-center py-2.5 border-b border-[#e2eaf4] text-xs sm:text-sm">
                     <span className="font-semibold text-[#44566c]">Semester 4 Fee</span>
-                    <strong className="text-[#071a36]">₹17,000</strong>
+                    <strong className="text-[#071a36]">₹12,700</strong>
                   </div>
                 </div>
               </div>
               <div className="bg-white p-4 rounded-2xl border border-[#d9e4f0] text-center">
                 <span className="text-xs text-[#5c6e85] block">Total 2-Year Programme Fee</span>
                 <span className="text-2xl sm:text-3xl font-black text-[#071a36] text-[#0d3460]">
-                  ₹68,000*
+                  ₹50,800*
                 </span>
                 <span className="block text-[10px] text-[#78889b] mt-1">
                   *Excluding nominal registration & per-paper exam fee
@@ -865,7 +856,7 @@ export default function IgnouOnlineMcaPage({
                     <tbody className="divide-y divide-white/10">
                       <tr>
                         <td className="py-3 text-slate-300">Total 2-Year Fee</td>
-                        <td className="py-3 font-black text-[#f4c64b] text-base">₹68,000</td>
+                        <td className="py-3 font-black text-[#f4c64b] text-base">₹50,800</td>
                         <td className="py-3 text-slate-300">₹1,50,000 – ₹2,80,000</td>
                       </tr>
                       <tr>

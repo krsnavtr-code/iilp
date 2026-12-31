@@ -291,16 +291,7 @@ export default function IgnouOnlineMbaPage({
           {/* Header Bar */}
           <header className="min-h-[76px] sm:min-h-[82px] bg-gradient-to-r from-[#06192f] to-[#103963] rounded-[22px] sm:rounded-[26px] px-4 sm:px-6 py-3 flex items-center justify-between shadow-[0_20px_46px_rgba(7,26,54,0.16)] border border-white/10">
             <div className="flex items-center gap-3">
-              <Image
-                src="/images/ignou-logo.png"
-                alt="IGNOU - The People's University"
-                width={260}
-                height={58}
-                className="h-8 sm:h-[46px] w-auto object-contain brightness-0 invert"
-                priority
-              />
-              <div className="h-7 w-px bg-white/20 hidden sm:block"></div>
-              <div className="hidden sm:flex flex-col">
+              <div className="flex flex-col">
                 <span className="text-xs font-black text-white leading-tight">
                   IIMSR
                 </span>
